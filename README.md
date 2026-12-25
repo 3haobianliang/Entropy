@@ -10,7 +10,7 @@
 
 [下载 Windows 版](https://github.com/3haobianliang/Entropy/releases/latest) · [微信打赏](#支持创作)
 
-![熵增游戏首页](title.png)
+
 
 ## 开始旅程
 
